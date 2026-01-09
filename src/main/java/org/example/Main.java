@@ -71,6 +71,11 @@ public class Main {
 
 //        22 june
         System.out.println("subhash mahajan");
-        
+
+        List<String> lw = new ArrayList();
+         List<String> lw = new ArrayList();
+         List<String> lw = new ArrayList();
+         List<String> lw = new ArrayList();
+
     }
 }
